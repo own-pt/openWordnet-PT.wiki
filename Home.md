@@ -1,3 +1,5 @@
 # Welcome to the openWordnet-PT wiki!
 
-Testando. 
+## Diretrizes da openWordnet-PT
+
+
