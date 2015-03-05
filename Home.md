@@ -2,7 +2,19 @@
 
 ## Diretrizes da openWordnet-PT
 
-Texto da Livy?
+### Sobre minúsculas e maiúsculas
+
+As entradas devem ser escritas em minúsculas, exceto nos seguintes casos:
+
+- Sempre que a entrada representar algo único, todas as suas palavras, exceto conectivos (“de”, “das”), estarão todas em maiúsculas. Exemplos: Princípio de Exclusão de Pauli, Teoria das Cordas. Diferente de: opinião pública, golfinho-do-ganges.
+- Areas da ciência serão sempre em maiúscula, exceto conectivos, como Mecânica Estatística, História da Arte.
+- Quando a entrada for o título de uma obra política ou religiosa, todas as suas palavras, exceto conectivos, devem aparecem em maiúscula. Exemplo: Primeira Epístola aos Coríntios.
+- Quando a entrada for o título de uma obra artística, apenas a primeira palavra do título e nomes próprios deverão aparecer em maiúsculas. Exemplo: Memórias póstumas de Brás Cubas.
+- Línguas são escritas em minúsculas. Exemplo: finlandês, línguas altaicas.
+- Conectivos em nomes próprios serão escritos em minúsculas. Exemplo: Ferdinand de Saussure, Johann Wolfgang von Goethe.
+
+As entradas que têm grafia diferente em PE e PB devem ter as duas formas. Exemplo:  género gramatical e gênero gramatical.
+
 
 ### Fontes de Referência
 
