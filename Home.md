@@ -1,7 +1,8 @@
-# Welcome to the openWordnet-PT wiki!
+# Welcome to the OpenWordnet-PT wiki!
+Nosso sistema pode ser pesquisado em http://logics.emap.fgv.br/wn
 
 ## Diretrizes da openWordnet-PT
-**Pergunta-vcvp:** foi decidido que 'e feminino por causa de rede, em vez de masculino por causa de lexico?
+**Pergunta-vcvp:** foi decidido que 'e feminino por causa de rede, em vez de masculino por causa de lexico? e foi decidido que iusamos minuscula pra open? nao acho bom nao.
 
 ### Sobre minúsculas e maiúsculas
 
