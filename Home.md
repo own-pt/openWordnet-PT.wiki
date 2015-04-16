@@ -4,17 +4,19 @@ Nosso sistema pode ser pesquisado em http://logics.emap.fgv.br/wn.
 ## Diretrizes da openWordnet-PT
 **Pergunta-vcvp:** foi decidido que 'e feminino por causa de rede, em vez de masculino por causa de lexico? e foi decidido que usamos minuscula pra open? nao acho bom nao.
 
+**livy** não foi decidido que open é minúsculo, é só um erro. Quanto a ser feminimo, prefiro. A gente fala A wordnet.
+
 ### Sobre minúsculas e maiúsculas
 
 As entradas devem ser escritas em minúsculas, exceto nos seguintes casos:
 
-- Sempre que a entrada representar algo único, todas as suas palavras, exceto conectivos (“de”, “das”), estarão  em maiúsculas. Exemplos: Princípio de Exclusão de Pauli, Teoria das Cordas. Diferente de: opinião pública, golfinho-do-ganges.
-
-**Pergunta-vcvp:** algo unico?  como e' que a gente vai saber se tem um Princípio de Exclusão de Pauli ou varios?
+- Sempre que a entrada representar algo único, específico e particular (nomes tratados como "substantivos próprios" pela Gramática Tradicional) todas as suas palavras, exceto conectivos (“de”, “das”), estarão  em maiúsculas. Exemplos: Princípio de Exclusão de Pauli, Teoria das Cordas. Diferente de: opinião pública, golfinho-do-ganges.
 
 - Areas da ciência serão sempre em maiúscula, exceto conectivos, como Mecânica Estatística, História da Arte.
 
-Pergunta-vcvp: essas sao  diretrizes do Michaelis? acho estranho obra política ou religiosa ser diferente de obra artistica. por que?
+**Pergunta-vcvp:** essas sao  diretrizes do Michaelis? acho estranho obra política ou religiosa ser diferente de obra artistica. por que?
+
+**livy:** são as diretrizes de algum dicionário, agora não lembro mais se do Micha. No novo acordo ortográfico do PT, nada é dito sobre isto, então usei a definição do dicionário. Na verdade, é bem corrente este uso: Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada. 
 
 - Quando a entrada for o título de uma obra política ou religiosa, todas as suas palavras, exceto conectivos, devem aparecer em maiúscula. Exemplo: Primeira Epístola aos Coríntios.
 - Quando a entrada for o título de uma obra artística, apenas a primeira palavra do título e nomes próprios deverão aparecer em maiúsculas. Exemplo: Memórias póstumas de Brás Cubas.
@@ -32,3 +34,4 @@ As entradas que têm grafia diferente em PE (Português Europeu) e PB (Portuguê
 - http://www.academia.org.br/abl/cgi/cgilua.exe/sys/start.htm?sid=23
 - http://www.portaldalinguaportuguesa.org/
 - http://www.aulete.com.br/
+
