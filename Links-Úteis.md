@@ -9,3 +9,13 @@ Tradução:
 Dicionários:
 
 - http://michaelis.uol.com.br
+- http://www.linguee.com.br/
+- http://www.aulete.com.br/
+- http://www.priberam.pt/
+- http://www.dicionarioinformal.com.br/
+- http://www.dicio.com.br/
+- https://pt.wiktionary.org
+
+Outros:
+
+- http://www.linguateca.pt/
