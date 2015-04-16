@@ -29,17 +29,17 @@ As entradas que têm grafia diferente em PE (Português Europeu) e PB (Portuguê
 
 ### Constituição dos Synset
 
-**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto, sem que isto altere o valor de verdade da proposição. 
+**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto, sem que isto altere o valor de verdade da proposição. Neste link, tem-se um synset: http://logics.emap.fgv.br/wn/synset?id=01503061-n.
 
 Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
-**ID** é o número que localiza o synset, seu "nome".
+**ID** é o número que localiza o synset, seu "nome". Considerando o exemplo acima, o ID do synset é 01503061-n.
 
-**Palavra** é cada um dos sinônimos presentes nos synsets.
+**Palavra** é cada um dos sinônimos presentes nos synsets. No synset considerado, as palavras que são sinônimas para este conjunto são "pássaro" e "ave".
 
-**Glosa** é uma pequena defição do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto definições, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados.
+**Glosa** é uma pequena defição do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto definições, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados. A glosa do exemplo acima é "animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas".
 
-**Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto.
+**Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto. No caso do synset acima, "O pássaro aprendeu a voar."
 
 ### Fontes de Referência
 
