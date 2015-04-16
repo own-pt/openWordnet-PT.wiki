@@ -1,7 +1,7 @@
-# Welcome to the OpenWordnet-PT wiki!
+# Welcome to the OpenWordnet-PT Wiki!
 Nosso sistema pode ser pesquisado em http://logics.emap.fgv.br/wn.
 
-## Diretrizes da openWordnet-PT
+## Diretrizes da OpenWordnet-PT
 **Pergunta-vcvp:** foi decidido que 'e feminino por causa de rede, em vez de masculino por causa de lexico? e foi decidido que usamos minuscula pra open? nao acho bom nao.
 
 **livy** não foi decidido que open é minúsculo, é só um erro. Quanto a ser feminimo, prefiro. A gente fala A wordnet.
@@ -27,6 +27,19 @@ As entradas devem ser escritas em minúsculas, exceto nos seguintes casos:
 
 As entradas que têm grafia diferente em PE (Português Europeu) e PB (Português Brasileiro) devem aparecer com as duas formas. Exemplo:  género gramatical e gênero gramatical.
 
+### Constituição dos Synset
+
+**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto, sem que isto altere o valor de verdade da proposição. 
+
+Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
+
+**ID** é o número que localiza o synset, seu "nome".
+
+**Palavra** é cada um dos sinônimos presentes nos synsets.
+
+**Glosa** é uma pequena defição do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto definições, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados.
+
+**Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto.
 
 ### Fontes de Referência
 
@@ -34,4 +47,3 @@ As entradas que têm grafia diferente em PE (Português Europeu) e PB (Portuguê
 - http://www.academia.org.br/abl/cgi/cgilua.exe/sys/start.htm?sid=23
 - http://www.portaldalinguaportuguesa.org/
 - http://www.aulete.com.br/
-
