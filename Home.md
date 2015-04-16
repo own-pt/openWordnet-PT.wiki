@@ -37,7 +37,7 @@ Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
 **Palavra** é cada um dos sinônimos presentes nos synsets. No synset considerado, as palavras que são sinônimas para este conjunto são "pássaro" e "ave".
 
-**Glosa** é uma pequena defição do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto definições, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados. A glosa do exemplo acima é "animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas".
+**Glosa** é uma pequena definição do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto definições, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados. A glosa do exemplo acima é "animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas".
 
 **Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto. No caso do synset acima, "O pássaro aprendeu a voar."
 
