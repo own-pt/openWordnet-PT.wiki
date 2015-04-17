@@ -12,19 +12,23 @@ Decidimos usar uma palavra feminina para designá-la por que "rede" (_net_) em p
 
 As entradas devem ser escritas em minúsculas, exceto nos seguintes casos:
 
-- Sempre que a entrada representar algo único, específico e particular (nomes tratados como "substantivos próprios" pela gramática tradicional) todas as suas palavras, exceto conectivos (“de”, “das”), estarão  em maiúsculas. Exemplos: Princípio de Exclusão de Pauli, Teoria das Cordas. Diferente de: opinião pública, golfinho-do-ganges.
+- Sempre que a entrada representar algo único, específico e particular (nomes tratados como "substantivos próprios" pela gramática tradicional) todas as suas palavras, exceto conectivos (“de”, “das”), estarão  em maiúsculas. Exemplos: Princípio de Exclusão de Pauli, Teoria das Cordas. Diferente de: opinião pública, tubarão-golfinho.
 
 **Valeria** nao gosta dessa diretriz, pois acha que os exemplos nao sao bons.
 E' muito dificil de saber quais sao as entidades unicas e no meu entender essas  nao sao.
  Teoria das Cordas 'e pelo menos uma area de ciencia, enquanto o principio do Pauli nao e' nem isso.
  E Ganges por si so' e' nome de rio, portanto seria maiusculo, se sozinho
 
-- Areas da ciência serão sempre em maiúscula, exceto conectivos, como Mecânica Estatística, História da Arte.
 
- No novo acordo ortográfico do Português, nada é dito sobre uso de minúsculas e maiúsculas, por isso Livy esta' usando a definição de um dicionário. Na verdade, é bem corrente este uso: Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada. 
+**livy** e o que seria melhor? já mudei o exemplo do golfinho-do-ganges.
+
+- Areas da ciência serão sempre em maiúscula, exceto conectivos, como Mecânica Estatística, História da Arte.
 
 - Quando a entrada for o título de uma obra política ou religiosa, todas as suas palavras, exceto conectivos, devem aparecer em maiúscula. Exemplo: Primeira Epístola aos Coríntios.
 - Quando a entrada for o título de uma obra artística, apenas a primeira palavra do título e nomes próprios deverão aparecer em maiúsculas. Exemplo: Memórias póstumas de Brás Cubas.
+
+( No Novo Acordo Ortográfico do Português, nada é dito sobre uso de minúsculas e maiúsculas, por isso seguimos os usos recorrentes em dicionários. Manter as palavras de obras artísticas em minúsculo (exceto a primeira palavra) é um uso bastante corrente: _Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada_.)
+
 
 - Línguas são escritas em minúsculas. Exemplo: finlandês, línguas altaicas.
 - Conectivos em nomes próprios serão escritos em minúsculas. Exemplo: Ferdinand de Saussure, Johann Wolfgang von Goethe.
@@ -59,11 +63,11 @@ Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do
 
 Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://logics.emap.fgv.br/wn/synset?id=01003050-a).
 
-É desejável que os sinônimos esgotem todas as possibilidades de indicar o significado de um synset. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as alternativas de tradução.  http://logics.emap.fgv.br/wn/synset?id=06778102-n
+É desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas nem sempre possível. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as traduções possíveis.  http://logics.emap.fgv.br/wn/synset?id=06778102-n
 
-Quando um synset original for muito específico e não houver tradução melhor em português, deve-se traduzir pelo hiperônimo (synset acima) mais próximo em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
+Quando um synset original for muito específico e não houver tradução melhor em português, deve-se traduzir pelo hiperônimo (synset acima) mais próximo que existir em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
 
-Glosas devem ser traduzidas o mais literalmente possível.
+Glosas devem ser traduzidas tao literalmente quanto for possível, mantendo a aceitabilidade da definição em português.
 
 ### Fontes de Referência
 
