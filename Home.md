@@ -2,10 +2,10 @@
 Nosso sistema pode ser utilizado para pesquisas em http://logics.emap.fgv.br/wn.
 
 ## Diretrizes da OpenWordnet-PT
-A OpenWordNet-PT é uma rede léxica, construida semi-automaticamente, seguindo o modelo da  WordNet de Princeton
+A OpenWordNet-PT é uma rede léxica, construída semi-automaticamente, seguindo o modelo da  WordNet de Princeton
 https://wordnet.princeton.edu/.
 
-Nos decidimos usar uma palavra feminina para designa-la, por causa de `rede' (net), mas poderiamos ter usado uma palavra masculina, pois as vezes pensamos no banco de dados lexicais (lexical knowledge base) que estamos construindo.
+Decidimos usar uma palavra feminina para designá-la por que "rede" (_net_) em português é feminino, mas poderíamos ter usado uma palavra masculina, pois, muitas vezes, também pensamos na OpenWordnet-PT como um banco de dados lexicais (lexical knowledge base) que estamos construindo.
 
 
 ### Sobre minúsculas e maiúsculas
