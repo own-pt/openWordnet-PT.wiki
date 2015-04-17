@@ -1,25 +1,29 @@
 # Welcome to the OpenWordnet-PT Wiki!
-Nosso sistema pode ser pesquisado em http://logics.emap.fgv.br/wn.
+Nosso sistema pode ser utilizado para pesquisas em http://logics.emap.fgv.br/wn.
 
 ## Diretrizes da OpenWordnet-PT
-**Pergunta-vcvp:** foi decidido que 'e feminino por causa de rede, em vez de masculino por causa de lexico? e foi decidido que usamos minuscula pra open? nao acho bom nao.
+A OpenWordNet-PT é uma rede léxica, construida semi-automaticamente, seguindo o modelo da Princeton WordNet.
+Nos decidimos usar uma palavra feminina para designa-la, por causa de `rede' (net), mas poderiamos ter usado uma palavra masculina, pois as vezes pensamos no banco de dados lexicais (lexical knowledge base) que estamos construindo.
 
-**livy** não foi decidido que open é minúsculo, é só um erro. Quanto a ser feminimo, prefiro. A gente fala A wordnet.
 
 ### Sobre minúsculas e maiúsculas
 
 As entradas devem ser escritas em minúsculas, exceto nos seguintes casos:
 
-- Sempre que a entrada representar algo único, específico e particular (nomes tratados como "substantivos próprios" pela Gramática Tradicional) todas as suas palavras, exceto conectivos (“de”, “das”), estarão  em maiúsculas. Exemplos: Princípio de Exclusão de Pauli, Teoria das Cordas. Diferente de: opinião pública, golfinho-do-ganges.
+- Sempre que a entrada representar algo único, específico e particular (nomes tratados como "substantivos próprios" pela gramática tradicional) todas as suas palavras, exceto conectivos (“de”, “das”), estarão  em maiúsculas. Exemplos: Princípio de Exclusão de Pauli, Teoria das Cordas. Diferente de: opinião pública, golfinho-do-ganges.
+
+**Valeria** nao gosta dessa diretriz, pois acha que os exemplos nao sao bons.
+E' muito dificil de saber quais sao as entidades unicas e no meu entender essas  nao sao.
+ Teoria das Cordas 'e pelo menos uma area de ciencia, enquanto o principio do Pauli nao e' nem isso.
+ E Ganges por si so' e' nome de rio, portanto seria maiusculo, se sozinho
 
 - Areas da ciência serão sempre em maiúscula, exceto conectivos, como Mecânica Estatística, História da Arte.
 
-**Pergunta-vcvp:** essas sao  diretrizes do Michaelis? acho estranho obra política ou religiosa ser diferente de obra artistica. por que?
-
-**livy:** são as diretrizes de algum dicionário, agora não lembro mais se do Micha. No novo acordo ortográfico do PT, nada é dito sobre isto, então usei a definição do dicionário. Na verdade, é bem corrente este uso: Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada. 
+ No novo acordo ortográfico do PT, nada é dito sobre uso de minúsculas e maiúsculas, então Livy esta' usando a definição de um dicionário. Na verdade, é bem corrente este uso: Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada. 
 
 - Quando a entrada for o título de uma obra política ou religiosa, todas as suas palavras, exceto conectivos, devem aparecer em maiúscula. Exemplo: Primeira Epístola aos Coríntios.
 - Quando a entrada for o título de uma obra artística, apenas a primeira palavra do título e nomes próprios deverão aparecer em maiúsculas. Exemplo: Memórias póstumas de Brás Cubas.
+
 - Línguas são escritas em minúsculas. Exemplo: finlandês, línguas altaicas.
 - Conectivos em nomes próprios serão escritos em minúsculas. Exemplo: Ferdinand de Saussure, Johann Wolfgang von Goethe.
 
@@ -29,11 +33,13 @@ As entradas que têm grafia diferente em PE (Português Europeu) e PB (Portuguê
 
 ### Constituição dos Synset
 
-**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto, sem que isto altere o valor de verdade da proposição. Neste link, tem-se um synset: http://logics.emap.fgv.br/wn/synset?id=01503061-n.
+**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto.
+
+Por exemplo neste link, tem-se um synset: http://logics.emap.fgv.br/wn/synset?id=01503061-n.
 
 Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
-**ID** é o número que localiza o synset, seu "nome". Considerando o exemplo acima, o ID do synset é 01503061-n.
+**ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, j para respectivamente substantivos, adjectivos, verbos e adverbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
 
 **Palavra** é cada um dos sinônimos presentes nos synsets. No synset considerado, as palavras que são sinônimas para este conjunto são "pássaro" e "ave".
 
@@ -45,15 +51,15 @@ Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
 Synsets em português devem conter sinônimos das palavras dos synsets em inglês. 
 
-Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do synset original (n, v, a). 
+Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do synset original (n, v, a, j). 
 
-Quando possível, manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado". http://logics.emap.fgv.br/wn/synset?id=01003050-a
+Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://logics.emap.fgv.br/wn/synset?id=01003050-a)
 
-Não é necessário que o sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas quando houver mais de uma tradução possível, esta pode ser incluída. http://logics.emap.fgv.br/wn/synset?id=06778102-n
+E' desejavel que os sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas nem sempre possível. Quando houver mais de uma tradução possível, esta pode ser incluída. http://logics.emap.fgv.br/wn/synset?id=06778102-n
 
 Quando um synset original for muito específico e não houver tradução possível em português, deve-se traduzir pelo hiperônimo (synset acima) mais próximo que existir em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
 
-Glosas devem ser traduzidas literalmente.
+Glosas devem ser traduzidas tao literalmente quanto for possível, mantendo a aceitabilidade da definicao em português.
 
 ### Fontes de Referência
 
