@@ -41,6 +41,20 @@ Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
 **Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto. No caso do synset acima, "O pássaro aprendeu a voar."
 
+### Da tradução dos synsets
+
+Synsets em português devem conter sinônimos das palavras dos synsets em inglês. 
+
+Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do synset original (n, v, a). 
+
+Quando for possível manter também a mesma raiz da palavra original, isto deve ser feito (por exemplo, traduzir "finished" por "finalizado". http://logics.emap.fgv.br/wn/synset?id=01003050-a
+
+Não é necessário que o sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas quando houver mais de uma tradução possível, esta pode ser incluída. http://logics.emap.fgv.br/wn/synset?id=06778102-n
+
+Quando um synset original for muito específico e não houver tradução possível em português, deve-se traduzir pelo hiperômino (synset acima) mais próximo que existir em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
+
+Glosas devem ser traduzidas literalmente.
+
 ### Fontes de Referência
 
 - http://michaelis.uol.com.br
