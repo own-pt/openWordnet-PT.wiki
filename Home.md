@@ -68,11 +68,11 @@ Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do
 
 Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://logics.emap.fgv.br/wn/synset?id=01003050-a).
 
-É desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas nem sempre possível. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as traduções possíveis.  http://logics.emap.fgv.br/wn/synset?id=06778102-n
+É desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas nem sempre é possível. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as traduções possíveis.  http://logics.emap.fgv.br/wn/synset?id=06778102-n
 
 Quando um synset original for muito específico e não houver tradução melhor em português, deve-se traduzir pelo hiperônimo (synset acima) mais próximo que existir em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
 
-Glosas devem ser traduzidas tao literalmente quanto for possível, mantendo a aceitabilidade da definição em português.
+Glosas devem ser traduzidas tão literalmente quanto for possível, mantendo a aceitabilidade da definição em português.
 
 ### Fontes de Referência
 
