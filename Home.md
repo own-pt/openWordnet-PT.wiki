@@ -2,7 +2,9 @@
 Nosso sistema pode ser utilizado para pesquisas em http://logics.emap.fgv.br/wn.
 
 ## Diretrizes da OpenWordnet-PT
-A OpenWordNet-PT é uma rede léxica, construida semi-automaticamente, seguindo o modelo da Princeton WordNet.
+A OpenWordNet-PT é uma rede léxica, construida semi-automaticamente, seguindo o modelo da  WordNet de Princeton
+https://wordnet.princeton.edu/.
+
 Nos decidimos usar uma palavra feminina para designa-la, por causa de `rede' (net), mas poderiamos ter usado uma palavra masculina, pois as vezes pensamos no banco de dados lexicais (lexical knowledge base) que estamos construindo.
 
 
@@ -19,7 +21,7 @@ E' muito dificil de saber quais sao as entidades unicas e no meu entender essas 
 
 - Areas da ciência serão sempre em maiúscula, exceto conectivos, como Mecânica Estatística, História da Arte.
 
- No novo acordo ortográfico do PT, nada é dito sobre uso de minúsculas e maiúsculas, então Livy esta' usando a definição de um dicionário. Na verdade, é bem corrente este uso: Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada. 
+ No novo acordo ortográfico do PT, nada é dito sobre uso de minúsculas e maiúsculas, por isso Livy esta' usando a definição de um dicionário. Na verdade, é bem corrente este uso: Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada. 
 
 - Quando a entrada for o título de uma obra política ou religiosa, todas as suas palavras, exceto conectivos, devem aparecer em maiúscula. Exemplo: Primeira Epístola aos Coríntios.
 - Quando a entrada for o título de uma obra artística, apenas a primeira palavra do título e nomes próprios deverão aparecer em maiúsculas. Exemplo: Memórias póstumas de Brás Cubas.
@@ -39,11 +41,12 @@ Por exemplo neste link, tem-se um synset: http://logics.emap.fgv.br/wn/synset?id
 
 Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
-**ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, j para respectivamente substantivos, adjectivos, verbos e adverbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
+**ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, j para, respectivamente, substantivos, adjectivos, verbos e adverbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
 
 **Palavra** é cada um dos sinônimos presentes nos synsets. No synset considerado, as palavras que são sinônimas para este conjunto são "pássaro" e "ave".
 
 **Glosa** é uma pequena definição do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto definições, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados. A glosa do exemplo acima é "animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas".
+**Valeria acha que isso nao 'e uma boa ideia, que a gente devia seguir o exemplo de wordnet nesse caso.
 
 **Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto. No caso do synset acima, "O pássaro aprendeu a voar."
 
@@ -51,9 +54,11 @@ Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
 Synsets em português devem conter sinônimos das palavras dos synsets em inglês. 
 
-Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do synset original (n, v, a, j). 
+Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do synset original (n, v, a, j) e o mesmo registro (palavra eruditas devem ser traduzidas por palavras eruditas e palavras comuns por palavras comuns). 
 
-Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://logics.emap.fgv.br/wn/synset?id=01003050-a)
+Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://logics.emap.fgv.br/wn/synset?id=01003050-a).
+
+
 
 E' desejavel que os sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas nem sempre possível. Quando houver mais de uma tradução possível, esta pode ser incluída. http://logics.emap.fgv.br/wn/synset?id=06778102-n
 
