@@ -41,9 +41,9 @@ Por exemplo neste link, tem-se um synset: http://logics.emap.fgv.br/wn/synset?id
 
 Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
-**ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, j para, respectivamente, substantivos, adjectivos, verbos e adverbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
+**ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, j para, respectivamente, substantivos, adjetivos, verbos e advérbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
 
-**Palavra** é cada um dos sinônimos presentes nos synsets. No synset considerado, as palavras que são sinônimas para este conjunto são "pássaro" e "ave".
+**Palavra** é cada um dos elementos que integra um synset. No synset considerado, as palavras que compõem o synset (palavras sinônimas) são "pássaro" e "ave".
 
 **Glosa** é uma pequena definição do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto definições, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados. A glosa do exemplo acima é "animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas".
 
@@ -59,9 +59,9 @@ Deve-se ao máximo tentar manter na tradução a mesma categoria morfológica do
 
 Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://logics.emap.fgv.br/wn/synset?id=01003050-a).
 
-E' desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas nem sempre possível. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente nao queremos adicionar todas as traducoes possíveis.  http://logics.emap.fgv.br/wn/synset?id=06778102-n
+É desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset, mas nem sempre possível. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as traduções possíveis.  http://logics.emap.fgv.br/wn/synset?id=06778102-n
 
-Quando um synset original for muito específico e não houver tradução claramente melhor em português, deve-se traduzir pelo hiperônimo (synset acima) mais próximo que existir em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
+Quando um synset original for muito específico e não houver tradução melhor em português, deve-se traduzir pelo hiperônimo (synset acima) mais próximo que existir em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
 
 Glosas devem ser traduzidas tao literalmente quanto for possível, mantendo a aceitabilidade da definição em português.
 
