@@ -15,6 +15,8 @@
 
 \#problema
 
+\#later (capaz de ser a mesma coisa que a sua \#decisao ou \#problema ou \#lack) eu acho que quero saber se um synset ja foi olhado e eu decidi que nao sei o que fazer com ele (vcvp)
+
 \#sugestao 
 
 \#provenance (de onde veio o dado/ideia)
