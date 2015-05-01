@@ -40,7 +40,7 @@ Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
 **ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, r para, respectivamente, substantivos, adjetivos, verbos e advérbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
 
-**Palavra** é cada um dos elementos que integra um synset. As variantes de um synset não necessariamente precisam ser palavras, mas podem também ser expressões mais complexas que uma única palavra, como em http://logics.emap.fgv.br/wn/synset?id=06413020-n. No synset considerado acima, as palavras que compõem o synset (palavras sinônimas) são "pássaro" e "ave".
+**Palavra** é cada um dos elementos que integra um synset. As variantes de um synset não necessariamente precisam ser palavras, mas podem também ser expressões mais complexas que uma única palavra, como em http://logics.emap.fgv.br/wn/synset?id=06413020-n. No synset considerado acima, as palavras que compõem o synset (palavras sinônimas) são "pássaro" e "ave". Deve-se incluir no campo palavra apenas expressões que possam ser intercambiadas com outros sinônimos em uma frase.
 
 **Glosa** é uma pequena explicação do synset. Diferente da WordNet de Princeton que coloca sob o rótulo "gloss" tanto explicações, quanto exemplos, a OpenWordNet-PT traz campos diferentes para cada um destes dados. A glosa do exemplo acima é "animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas".
 
@@ -49,7 +49,7 @@ Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 
 **livy**: a wordnet de princeton faz uma bagunça entre glosa e exemplo... na verdade para eles, exemplos são opcionais e não parece haver um critério para os synsets que têm exemplos e os que não têm. eu vejo esta distinção entre a nossa e a deles como uma melhoria. A nossa está ficando melhor e mais bem organizada. Pq vc não gosta?
 
-**Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto. No caso do synset acima, "O pássaro aprendeu a voar."
+**Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto. No caso do synset acima, "O pássaro aprendeu a voar." As frases devem ser pontuadas e serem iniciadas por letras maiúsculas.
 
 ### Da tradução dos synsets
 
