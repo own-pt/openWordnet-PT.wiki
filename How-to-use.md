@@ -1,4 +1,16 @@
-**Guia para o usuário**
+# Guia para o usuário
+
+# Busca
+
+O campo de busca aceita a notação ```FIELD:VALUE```. Onde ```FIELD```é o nome do campo dos documentos onde ```VALUE``` será buscado. Por exemplo, podemos buscar por ```word_pt:casa``` quando queremos os synsets onde a string casa ocorre no campo ```word_pt```. Os campos existentes são: ```word_pt```, ```word_en```, ```gloss_pt```, ```gloss_en```, ```nomlex_verb```, ```nomlex_noun``` e ```id```. 
+
+Para listar todos os synsets, buscamos por ```*:```. Dizendo assim que desejamos buscar por qualquer valor em qualquer campo.
+
+```limit``` é um novo parâmetro de url. No momento, não temos nenhum controle ou link na interface para colocar este parâmetro na url, vc precisa editar a url na mão e adicionar este parâmetro.
+
+http://logics.emap.fgv.br/wn/search?term=sea&limit=200
+
+
 
 o que é a wordnet
 
