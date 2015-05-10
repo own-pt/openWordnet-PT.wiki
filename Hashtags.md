@@ -27,6 +27,8 @@
 
 \#provenance (de onde veio o dado/ideia)
 
+\#exemplo (problema nos exemplos)
+
 #out out of dictionaries, exemplo de coloquialismo, palavra não dicionarizada, gíria.
 
 \#stil2015
