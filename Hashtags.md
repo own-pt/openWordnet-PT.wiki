@@ -23,6 +23,8 @@
 
 \#sugestao 
 
+\#prep synset verbal, cujas words são complicadas de decidir se deveriam vir acompanhado de preposição ou não
+
 \#provenance (de onde veio o dado/ideia)
 
 \#stil2015
