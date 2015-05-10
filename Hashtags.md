@@ -9,6 +9,8 @@
 
 \#plural (glosa com problema de plural)
 
+\#preposicao (glosa com problema de preposição)
+
 \#decisao (algo a ser decidido)
 
 \#lack (sense que parece faltar em PT)
