@@ -10,7 +10,7 @@ Para listar todos os synsets, buscamos por ```*:*```. Dizendo assim que desejamo
 
 http://logics.emap.fgv.br/wn/search?term=sea&limit=200
 
-
+Ver http://www.openjems.com/solr-regex-tutorial/
 
 o que é a wordnet
 
