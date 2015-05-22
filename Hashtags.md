@@ -29,6 +29,8 @@
 
 \#exemplo (problema nos exemplos)
 
-#out out of dictionaries, exemplo de coloquialismo, palavra não dicionarizada, gíria.
+\#out out of dictionaries, exemplo de coloquialismo, palavra não dicionarizada, gíria.
 
 \#stil2015
+
+#ndv non direct verb, usado quando há verbos específicos em inglês cuja tradução direta em português aparenta ser inexistente
