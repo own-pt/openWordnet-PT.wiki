@@ -8,6 +8,8 @@ Tradução:
 
 Dicionários:
 
+- http://www.academia.org.br/abl/cgi/cgilua.exe/sys/start.htm?sid=23
+- http://www.portaldalinguaportuguesa.org/
 - http://michaelis.uol.com.br
 - http://www.linguee.com.br/
 - http://www.aulete.com.br/
