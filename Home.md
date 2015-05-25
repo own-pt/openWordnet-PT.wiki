@@ -59,9 +59,3 @@ Quando um synset original for muito específico e não houver tradução melhor 
 
 Glosas devem ser traduzidas tão literalmente quanto for possível, mantendo a aceitabilidade da definição em português.
 
-### Fontes de Referência
-
-- http://michaelis.uol.com.br
-- http://www.academia.org.br/abl/cgi/cgilua.exe/sys/start.htm?sid=23
-- http://www.portaldalinguaportuguesa.org/
-- http://www.aulete.com.br/
