@@ -24,33 +24,13 @@ Outros exemplos incluem áreas de conhecimento (Mecânica Estatística, Históri
 
 - Línguas são escritas em minúsculas em português. Exemplo: finlandês, línguas altaicas. Nomes de povos e etnias tambem são escritos em minúsculas em português: zulus, franceses, armênios. Finalmente religiões e seus praticantes: católicos, protestantes, hindus, budistas, macumbeiros e umbandistas.
 
-
-
 ### Português Europeu e Português Brasileiro
 
 As entradas que têm grafia diferente em PE (Português Europeu) e PB (Português Brasileiro) devem aparecer (dentro das nossas possibilidades) com as duas formas, no entanto não marcamos na OpenWordnet-PT onde cada forma é usada. Exemplo:  género gramatical e gênero gramatical.
 
 ### Constituição dos Synset
 
-**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto.
-
-Por exemplo, neste link http://logics.emap.fgv.br/wn/synset?id=01503061-n, tem-se o synset:
-
---------------
-01503061-n
-English
-(warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings)
-bird
-
-Portuguese
-Gloss: animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas
-Ex.: O pássaro aprendeu a voar.
-
-pássaro • ave 
-
-------------
-
-Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
+**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto. Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO, vide http://logics.emap.fgv.br/wn/synset?id=01503061-n.
 
 **ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, r para, respectivamente, substantivos, adjetivos, verbos e advérbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
 
