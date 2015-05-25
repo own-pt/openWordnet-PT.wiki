@@ -19,7 +19,7 @@ Outros exemplos incluem áreas de conhecimento (Mecânica Estatística, Históri
 
 (No Novo Acordo Ortográfico do Português, nada é dito sobre uso de minúsculas e maiúsculas, por isso seguimos os usos recorrentes em dicionários. Manter as palavras de obras artísticas em minúsculo (exceto a primeira palavra) é um uso bastante corrente: _Memórias das minhas putas tristes, Cem anos de solidão, As mil e uma noites, A incrível e triste história da Cândida Erêndira e sua avó desalmada_.)
 
-(Enunciados famosos são debativeis e Valeria nao gosta do uso de maiúsculas para os mesmos, pois um julgamento de valor sobre a importância do mesmo precisa ser feito. Temos o  mesmo problema de 'notabilidade' com o julgamento do que constitui uma área de conhecimento.)
+(Enunciados famosos são debatíveis e Valeria nao gosta do uso de maiúsculas para os mesmos, pois um julgamento de valor sobre a importância do mesmo precisa ser feito. Temos o  mesmo problema de 'notabilidade' com o julgamento do que constitui uma área de conhecimento.)
 
 
 - Línguas são escritas em minúsculas em português. Exemplo: finlandês, línguas altaicas. Nomes de povos e etnias tambem são escritos em minúsculas em português: zulus, franceses, armênios. Finalmente religiões e seus praticantes: católicos, protestantes, hindus, budistas, macumbeiros e umbandistas.
@@ -28,9 +28,22 @@ Outros exemplos incluem áreas de conhecimento (Mecânica Estatística, Históri
 
 As entradas que têm grafia diferente em PE (Português Europeu) e PB (Português Brasileiro) devem aparecer (dentro das nossas possibilidades) com as duas formas, no entanto não marcamos na OpenWordnet-PT onde cada forma é usada. Exemplo:  género gramatical e gênero gramatical.
 
-### Constituição dos Synset
+### Constituição dos Synsets
 
-**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto. Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO, vide http://logics.emap.fgv.br/wn/synset?id=01503061-n.
+**Synset** é um conjunto (set) de sinônimos (syn), um conjunto de palavras que são substituíveis entre si em algum contexto. Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO. Um exemplo pode ser visto em  http://logics.emap.fgv.br/wn/synset?id=01503061-n.
+
+01503061-n
+English
+
+(warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings)
+
+bird
+Portuguese
+
+Gloss: animal vertebrado de sangue quente, ovípadro caracterizado por ter o corpo coberto de penas e os membros dianteiros modificados como asas
+
+
+pássaro • ave 
 
 **ID** é o número que localiza o synset, seu "offset", seguido por uma letra que caracteriza a classe gramatical do synset (n, a, v, r para, respectivamente, substantivos, adjetivos, verbos e advérbios). Considerando o exemplo acima, o ID do synset é 01503061-n.
 
