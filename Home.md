@@ -28,7 +28,7 @@ Outros exemplos incluem areas de conhecimento (Mecânica Estatística, História
 
 ### Português Europeu e Português Brasileiro
 
-As entradas que têm grafia diferente em PE (Português Europeu) e PB (Português Brasileiro) devem aparecer com as duas formas. Exemplo:  género gramatical e gênero gramatical.
+As entradas que têm grafia diferente em PE (Português Europeu) e PB (Português Brasileiro) devem aparecer com as duas formas, no entanto não marcamos na OpenWordnet-PT onde cada forma é usada. Exemplo:  género gramatical e gênero gramatical.
 
 ### Constituição dos Synset
 
@@ -50,6 +50,11 @@ Synsets são constituídos por: ID, PALAVRA, GLOSA, EXEMPLO.
 **livy**: a wordnet de princeton faz uma bagunça entre glosa e exemplo... na verdade para eles, exemplos são opcionais e não parece haver um critério para os synsets que têm exemplos e os que não têm. eu vejo esta distinção entre a nossa e a deles como uma melhoria. A nossa está ficando melhor e mais bem organizada. Pq vc não gosta?
 
 **Exemplo** é uma frase que demonstra o uso de uma dada palavra em um contexto. No caso do synset acima, "O pássaro aprendeu a voar." As frases devem ser pontuadas e serem iniciadas por letras maiúsculas.
+
+Adendo: Valeria de Paiva discorda da ideia de que uma separação rígida entre definiçõeses e exemplos seja uma melhoria da OpenWordnet em relação à WordNet de Princeton e deixa registrado seu voto vencido, a favor de seguir o modelo de Princeton. A objeção principal dela é que a fronteira entre expressões que devem estar na OpenWordnet e expressoes que são explicações dessas não é clara, e que portanto, não deve-se tentar fazer uma distinção categórica.
+
+Os demais pesquisadores (Livy, Alexandre, Cláudia) optam pela separação por que: i. as expressões a serem usadas por ferramentas de NLP não incluem, geralmente, as glosas e os exemplos, logo, a falta de clareza sobre uma expressão ser glosa ou exemplo não altera a qualidade do recurso, ii. otimizamos a forma de obter glosas e exemplos ao separá-los; 3. a WordNet de Princeton, ao unificar glosas e exemplos, se abstem de apresentar glosas e exemplos para todos os synset, o que ao nosso ver é negativo, além de dar a entender de que glosas e exemplos têm o mesmo papel em um recurso, o que não é verdade. Glosas, algumas vezes, poderiam ser intercambiadas por words, já exemplos, nunca poderiam; 4. acreditamos que a separação explícita entre glosas e exemplos aumenta nossa organização interna sem atrapalhar qualquer funcionalidade do recurso.
+
 
 ### Da tradução dos synsets
 
