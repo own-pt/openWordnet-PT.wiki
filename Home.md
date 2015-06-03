@@ -1,5 +1,5 @@
 # Welcome to the OpenWordnet-PT Wiki!
-Nosso sistema pode ser utilizado para pesquisas em http://logics.emap.fgv.br/wn.
+Nosso sistema pode ser utilizado para pesquisas em http://wnpt.brlcloud.com/wn.
 
 ## Diretrizes da OpenWordnet-PT
 A OpenWordNet-PT é uma rede léxica, construída semi-automaticamente, seguindo o modelo da  WordNet de Princeton
@@ -75,4 +75,3 @@ Quando possível, devemos manter também a mesma raiz da palavra original (por e
 Quando um synset original for muito específico e não houver tradução melhor em português, deve-se traduzir pelo hiperônimo (synset acima) mais próximo que existir em português. http://logics.emap.fgv.br/wn/synset?id=07742513-n
 
 Glosas devem ser traduzidas tão literalmente quanto for possível, mantendo a aceitabilidade da definição em português.
-
