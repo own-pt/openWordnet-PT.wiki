@@ -1,9 +1,8 @@
 **Hashtags utilizadas para comentários**
 
-
-\#acordo (acordo ortográfico 2009)
-
-\#glosa  (tem a ver com glosa)
+- #sameas:NNNNNN-t indica que o synset do comentário deveria ser juntado ao synset NNNNNN-t.
+- #acordo (acordo ortográfico 2009)
+- #glosa  (tem a ver com glosa)
 
 \#genero (glosa com problema de gênero)
 
