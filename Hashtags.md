@@ -16,6 +16,5 @@
 - #provenance (de onde veio o dado/ideia)
 - #exemplo (problema nos exemplos)
 - #out out of dictionaries, exemplo de coloquialismo, palavra não dicionarizada, gíria.
-- #stil2015
-
- #ndv non direct verb, usado quando há verbos específicos em inglês cuja tradução direta em português aparenta ser inexistente
+- #stil2015 exemplo de marcação de casos tratados durante trabalho em algum artigo.
+- #ndv non direct verb, usado quando há verbos específicos em inglês cuja tradução direta em português aparenta ser inexistente
