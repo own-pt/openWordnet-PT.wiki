@@ -8,9 +8,20 @@ Para listar todos os synsets, buscamos por ```*:*```. Dizendo assim que desejamo
 
 ```limit``` é um novo parâmetro de url. No momento, não temos nenhum controle ou link na interface para colocar este parâmetro na url, vc precisa editar a url na mão e adicionar este parâmetro.
 
-http://logics.emap.fgv.br/wn/search?term=sea&limit=200
+http://wnpt.brlcloud.com/wn/search?term=sea&limit=200
 
 Ver http://www.openjems.com/solr-regex-tutorial/
+
+Podemos também usar expressões regulares colocando no campo de busca 
+
+```
+word_pt:/.*_.*/
+```
+
+Vide http://wnpt.brlcloud.com/wn/search?term=word_pt%3A%2F.*_.*%2F
+
+
+
 
 o que é a wordnet
 
