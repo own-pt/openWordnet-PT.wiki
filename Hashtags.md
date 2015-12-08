@@ -4,16 +4,24 @@
 - #acordo (acordo ortográfico 2009)
 - #glosa  (tem a ver com glosa)
 - #genero (glosa com problema de gênero)
+- #sport (ou #sports ou #baseball - synsets que têm a ver com sport e são difíceis de traduzir)
 - #plural (glosa com problema de plural)
 - #preposicao (glosa com problema de preposição)
 - #decisao (algo a ser decidido)
 - #lack (sense que parece faltar em PT)
 - #se (como marcar o -se?)
+- #split
+- #typo (erro de grafia)
 - #problema
+- #pairXX (a hashtag aparece em dois synsets que provavelmente deveriam ser um só)
 - #later (capaz de ser a mesma coisa que a sua \#decisao ou \#problema ou \#lack) eu acho que quero saber se um synset ja foi olhado e eu decidi que nao sei o que fazer com ele (vcvp)
 - #sugestao 
 - #prep synset verbal, cujas words são complicadas de decidir se deveriam vir acompanhado de preposição ou não
 - #provenance (de onde veio o dado/ideia)
+- #estrangeirismo 
+- #mwe
+- #abox
+- #adj (problemas dos adj.pert)
 - #exemplo (problema nos exemplos)
 - #out out of dictionaries, exemplo de coloquialismo, palavra não dicionarizada, gíria.
 - #stil2015 exemplo de marcação de casos tratados durante trabalho em algum artigo.
