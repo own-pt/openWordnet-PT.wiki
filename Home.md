@@ -71,6 +71,6 @@ Os demais pesquisadores (Livy Real, Alexandre Rademaker, Cláudia Freitas) optam
 
 - É desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as traduções possíveis, o que destroi a idéia mesma de synset, http://wnpt.brlcloud.com/wn/synset?id=06778102-n
 
-- Quando um synset original for muito específico e não houver tradução melhor em português, deve-se deixar ele sem palavra em PT. Marcando ser um synset não lexicalizado em PT. (Esta diretiva ainda não é consenso no grupo).
+- Quando um synset original for muito específico e não houver uma tradução ideal em português, certos membros do grupo acham que o synset deve ser deixado em branco, sem palavra alguma em português. Isso indicaria ser um synset não lexicalizado em PT. (Esta diretiva  não é consenso no grupo. Valeria de Paiva é contra, pois acha que conceitos podem ser sempre traduzidos, a caracterização do que constitui um synset em português não é clara ainda).
 
 - Glosas devem ser traduzidas tão literalmente quanto for possível, mantendo a aceitabilidade da definição em português. Glosas e exemplos devem ser, sempre que possíveis, frases bem formadas, com iniciais em maiúsculas e pontuação. 
