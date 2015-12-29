@@ -63,13 +63,14 @@ Os demais pesquisadores (Livy Real, Alexandre Rademaker, Cláudia Freitas) optam
 
 ### Da tradução dos synsets
 
-Synsets em português devem conter sinônimos das palavras dos synsets em inglês. 
+- Synsets em português devem conter sinônimos das palavras dos synsets em inglês. 
 
-Deve-se manter na tradução a mesma categoria morfológica do synset original (n, v, a, r) e o mesmo registro (palavra eruditas devem ser traduzidas por palavras eruditas e palavras mais cotidianas por palavras comuns). 
+- Deve-se manter na tradução a mesma categoria morfológica do synset original (n, v, a, r) e o mesmo registro (palavra eruditas devem ser traduzidas por palavras eruditas e palavras mais cotidianas por palavras comuns). 
 
-Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://wnpt.brlcloud.com/wn/synset?id=01003050-a).
+- Quando possível, devemos manter também a mesma raiz da palavra original (por exemplo, traduzir "finished" por "finalizado" em http://wnpt.brlcloud.com/wn/synset?id=01003050-a).
 
-É desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as traduções possíveis, o que destroi a idéia mesma de synset, http://wnpt.brlcloud.com/wn/synset?id=06778102-n
+- É desejável que os sinônimos esgotem todas as possibilidades de representar o significado de um synset. Quando houver mais de uma tradução possível, esta pode ser incluída, mas claramente não ambicionamos adicionar todas as traduções possíveis, o que destroi a idéia mesma de synset, http://wnpt.brlcloud.com/wn/synset?id=06778102-n
 
+- Quando um synset original for muito específico e não houver tradução melhor em português, deve-se deixar ele sem palavra em PT. Marcando ser um synset não lexicalizado em PT. (Esta diretiva ainda não é consenso no grupo).
 
-Glosas devem ser traduzidas tão literalmente quanto for possível, mantendo a aceitabilidade da definição em português. Glosas e exemplos devem ser, sempre que possíveis, frases bem formadas, com iniciais em maiúsculas e pontuação. 
+- Glosas devem ser traduzidas tão literalmente quanto for possível, mantendo a aceitabilidade da definição em português. Glosas e exemplos devem ser, sempre que possíveis, frases bem formadas, com iniciais em maiúsculas e pontuação. 
