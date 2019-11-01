@@ -1,5 +1,5 @@
 # Welcome to the OpenWordnet-PT Wiki!
-Nosso sistema pode ser utilizado para pesquisas em http://wnpt.brlcloud.com/wn.
+Nosso sistema pode ser utilizado para pesquisas em http://openwordnet-pt.org.
 
 ## Diretrizes da OpenWordnet-PT
 A OpenWordNet-PT é uma rede léxica, construída semi-automaticamente, seguindo o modelo da  WordNet de Princeton
