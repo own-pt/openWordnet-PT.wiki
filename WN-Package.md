@@ -59,8 +59,7 @@ If no lemma parameter is parsed, the library returns all instances possible:
 
 ### Words Similarity
 ### Wordsense Disambiguation
-
-
+### Lemmatization and Normalization
 
 ## WN from NLTK
 
